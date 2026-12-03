@@ -1,0 +1,30 @@
+# Version control & local IDE metadata
+.git
+.gitignore
+.vscode/
+.idea/
+*.swp
+*.DS_Store
+
+# Dependencies & build artifacts (rebuilt inside the Dockerfile or multi-stage build)
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Tests & docs not needed at runtime
+tests/
+__tests__/
+*.test.*
+*.spec.*
+README.md
+docs/
